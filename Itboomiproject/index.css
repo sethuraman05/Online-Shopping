@@ -1,0 +1,192 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: #2f2f44;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  padding: 20px;
+}
+
+
+.card {
+  background: #fff;
+  max-width: 900px;
+  width: 100%;
+  border-radius: 18px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+}
+
+.content {
+  flex: 1;
+  padding: 40px;
+}
+
+.content h1 {
+  margin-bottom: 15px;
+  font-size: 32px;
+}
+
+.subtitle {
+  color: #555;
+  margin-bottom: 20px;
+  line-height: 1.5;
+    font-weight: 600;
+
+}
+
+.features li {
+  font-weight: 600;
+}
+
+
+
+.features {
+  list-style: none;
+  margin-bottom: 25px;
+}
+
+.features li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 12px;
+  font-size: 15px;
+  color: #333;
+}
+
+.features i {
+  color: #ff6a3d;
+  font-size: 18px;
+  margin-top: 2px;
+}
+
+label {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+input {
+  width: 100%;
+ padding: 12px;
+  margin: 8px 0 16px;
+border-radius: 6px;
+  border: 1px solid #0f0f0f;
+}
+
+button {
+  width: 100%;
+padding: 14px;
+  background: #1e1e2f;
+color: #fff;
+  border: none;
+border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #fd7045;
+}
+
+#message {
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.image-box {
+  flex: 1;
+width: 20vh;
+height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.image-box img {
+  max-width: 280px;
+}
+
+
+@media (max-width: 768px) {
+  .card {
+    flex-direction: column-reverse;
+  }
+
+  .image-box {
+    padding: 30px;
+  }
+
+  .content {
+    padding: 30px;
+  }
+}
+
+@media (max-width: 480px) {
+  .card {
+    flex-direction: column-reverse;
+    border-radius: 0;
+  }
+
+  .content {
+    padding: 20px;
+  }
+
+  .content h1 {
+    font-size: 26px;
+  }
+
+  .subtitle {
+    font-size: 14px;
+  }
+
+  .features li {
+    font-size: 14px;
+  }
+
+  .image-box {
+    padding: 20px;
+  }
+
+  .image-box img {
+    max-width: 220px;
+  }
+
+  button {
+    font-size: 15px;
+  }
+}
+
+
+@media (min-width: 481px) and (max-width: 1024px) {
+  .card {
+    flex-direction: row;
+    max-width: 720px;
+  }
+
+  .content {
+    padding: 30px;
+  }
+
+  .content h1 {
+    font-size: 30px;
+  }
+
+  .image-box img {
+    max-width: 260px;
+  }
+}
+
+
